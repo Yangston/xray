@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #05080f;
+}
+
+body {
+  margin: 0;
+  color: #e7fbff;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.scanner-grid {
+  background:
+    linear-gradient(rgba(82, 243, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(82, 243, 255, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.glass-panel {
+  background: rgba(9, 15, 25, 0.74);
+  border: 1px solid rgba(143, 241, 255, 0.18);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(18px);
+}
+
+.pulse-dot {
+  animation: pulse-dot 1.8s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(82, 243, 255, 0.48);
+  }
+
+  50% {
+    transform: scale(1.13);
+    box-shadow: 0 0 0 12px rgba(82, 243, 255, 0);
+  }
+}
